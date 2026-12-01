@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="la">
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>bibliotheca</title>
+    <title>BIBLIOTHECA</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/styles.css">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+    <link rel="icon" type="image/png" sizes="144x144" href="/favicon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,12 +21,13 @@
     <div class="navbar">
 
         <div class="brand">
-            <i class="bi bi-bank brand-logo"></i>
+            <i class="bi bi-leaf brand-logo"></i>
             <span class="brand-name">LATINARIS</span>
         </div>
 
         <div class="nav-actions">
-            <a href="https://github.com/latinaris/latinaris.github.com" class="nav-link" aria-label="Visit our GitHub repository">
+            <a href="https://github.com/latinaris/latinaris.github.io" class="nav-link"
+                aria-label="Visit our GitHub repository">
                 <i class="bi bi-github"></i>
             </a>
             <button id="menu-toggle" class="menu-btn" aria-label="Open navigation menu" aria-expanded="false">
@@ -43,52 +44,61 @@
 
 
             <div class="widget">
-                <h1 class="title">BIBLIOTHECA LATINA</h1>
-                <h2>A-Z</h2>
+                <h1 class="title">BIBLIOTHECA</h1>
             </div>
 
 
-
             <div class="content">
-                <p>
-                <ul>
 
-                    <li><a href="/bib/fabulae-aesopiae/lupus-et-agnus.html">lupus et agnus</a></li>
-                    <li><a href="/bib/adespota/testamentum-porcelli.html">testamentum porcelli</a></li>
-                    <li><a href="/bib/biblia/turris-babylonis.html">turris Babylonis</a></li>
 
-                </ul>
-                </p>
+                <ul class="collection-list">
+    <li>
+        <a href="/bib/fabulae-aesopiae/index.html">
+            <i class="bi bi-collection-fill work-icon"></i>
+            fabulae Aesopiae
+        </a>
+    </li>
+    <li>
+        <a href="/bib/anonyma/index.html">
+            <i class="bi bi-collection-fill work-icon"></i>
+            anonyma
+        </a>
+    </li>
+    <li>
+        <a href="/bib/historiae-biblicae/index.html">
+            <i class="bi bi-collection-fill work-icon"></i>
+            historiae biblicae
+        </a>
+    </li>
+</ul>
+
+                <!---<ul class="collection-list">
+                    <li>
+                        <a href="/bib/fabulae-aesopiae/lupus-et-agnus.html">
+                            <i class="bi bi-journal-text work-icon"></i>
+                            lupus et agnus
+                        </a>
+
+                    </li>
+                    <li>
+                        <a href="/bib/fabulae-aesopiae/columba-et-anguis.html">
+                            <i class="bi bi-journal-text work-icon"></i>
+                            columba et anguis
+                        </a>
+                    </li>
+                </ul>--->
 
 
             </div>
         </main>
 
-        <!-- Slim Right-Side Sharing & Citation Rail -->
-        <div class="share-rail" aria-label="Share and cite actions">
-            <button type="button" class="share-rail-btn" id="copy-link-btn" title="Copy article link"
-                aria-label="Copy article link">
-                <i class="bi bi-link-45deg"></i>
-            </button>
-            <button type="button" class="share-rail-btn" id="cite-btn" title="Copy citation" aria-label="Copy citation">
-                <i class="bi bi-quote"></i>
-            </button>
-            <a class="share-rail-btn"
-                href="mailto:?subject=testamentum%20porcelli&body=https://latinaris.github.io/bib/index.html"
-                title="Share via email" aria-label="Share via email">
-                <i class="bi bi-envelope-fill"></i>
-            </a>
-            <button type="button" class="share-rail-btn" onclick="window.print()" title="Print article"
-                aria-label="Print article">
-                <i class="bi bi-printer-fill"></i>
-            </button>
-        </div>
+
 
     </div>
 
-    <footer class="site-footer">
+    <!---<footer class="site-footer">
         <p>&copy; MMXXVI Latinaris</p>
-    </footer>
+    </footer>--->
     <div id="menu-backdrop" class="menu-backdrop"></div>
 
     <!-- Right-Side Off-Canvas Drawer -->
